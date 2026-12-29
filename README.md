@@ -6,7 +6,9 @@ TutorFlow is my BSc thesis project in Computer Science at the University of Pann
 
 > The source code is private. This repository presents the product, its architecture and the reasoning behind it.
 
-![Weekly schedule with one lesson awaiting payment and one paid lesson](docs/screenshots/web/lessons-payment.png)
+[![Watch the TutorFlow demo video](docs/video/poster.png)](https://github.com/richardneuvald/TutorFlow-showcase/blob/main/docs/video/tutorflow-demo.mp4)
+
+*One-minute walkthrough with English captions, recorded with demo data. The narration is AI-generated.*
 
 ## What it does
 
@@ -35,6 +37,8 @@ All people and lessons shown are fictional demo data. The hours and student coun
 | ![Tutor search with filters](docs/screenshots/web/teacher-search.png) | ![Booking form with free time slots and price](docs/screenshots/web/booking.png) |
 | **Chat** | **Sign in with a password or QR code** |
 | ![Conversation between a student and a tutor](docs/screenshots/web/chat.png) | ![Sign-in page with a QR code](docs/screenshots/web/sign-in.png) |
+| **Confirmed lesson awaiting payment** | **Settings** |
+| ![Weekly schedule with one lesson awaiting payment and one paid lesson](docs/screenshots/web/lessons-payment.png) | ![Theme, language and currency settings](docs/screenshots/web/settings.png) |
 | **Schedule, dark theme** | **Tutor profile** |
 | ![Schedule page in the dark theme](docs/screenshots/web/schedule-dark.png) | ![Tutor profile page](docs/screenshots/web/teacher-profile.png) |
 
