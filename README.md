@@ -2,7 +2,7 @@
 
 **A platform where students find private tutors, book lessons, pay online and stay in touch, on web and mobile.**
 
-TutorFlow is my thesis project. It replaces the usual mix of calendar, chat app and spreadsheet with one system for tutors and their students.
+TutorFlow is my BSc thesis project in Computer Science at the University of Pannonia, Hungary. It replaces the usual mix of calendar, chat app and spreadsheet with one system for tutors and their students.
 
 > The source code is private. This repository presents the product, its architecture and the reasoning behind it.
 
@@ -92,6 +92,6 @@ flowchart LR
 
 ## Author
 
-Richard Neuvald · [GitHub](https://github.com/richardneuvald)
+Richard Neuvald · Computer Science BSc, University of Pannonia · [GitHub](https://github.com/richardneuvald)
 
 © 2026 Richard Neuvald. All rights reserved. See [LICENSE](LICENSE).
